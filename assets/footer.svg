@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Thanks for visiting"><defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".05"/></pattern><radialGradient id="rg" cx="50%" cy="120%" r="60%"><stop offset="0" stop-color="#4df3ff" stop-opacity=".18"/><stop offset="1" stop-color="#4df3ff" stop-opacity="0"/></radialGradient></defs>
+<style>.s{font-family:'Space Grotesk','Segoe UI',Ubuntu,Arial,sans-serif}.m{font-family:'JetBrains Mono',Consolas,monospace}
+.a{opacity:0;animation:a 9s infinite}.a2{animation-delay:1.6s}.a3{animation-delay:2.4s}@keyframes a{0%{opacity:0}8%{opacity:1}85%{opacity:1}95%,100%{opacity:0}}
+.f{stroke-dasharray:4 7;animation:f 1.2s linear infinite}@keyframes f{to{stroke-dashoffset:-22}}</style>
+<rect width="1200" height="200" rx="18" fill="#050505"/><rect width="1200" height="200" rx="18" fill="url(#dots)"/><rect width="1200" height="200" rx="18" fill="url(#rg)"/>
+<rect x=".5" y=".5" width="1199" height="199" rx="18" fill="none" stroke="#1c1c1c"/>
+<text class="s" x="600" y="78" text-anchor="middle" font-size="38" font-weight="700" fill="#f2f2f2" letter-spacing="-1">Thanks for stopping by.</text>
+<text class="m a" x="600" y="118" text-anchor="middle" font-size="15" fill="#8a8a8a"><tspan fill="#4df3ff">$</tspan> ping joss --collab</text>
+<text class="m a a2" x="600" y="144" text-anchor="middle" font-size="15" fill="#bdbdbd">64 bytes from joss: icmp_seq=1 ttl=64 time=0.42 ms</text>
+<text class="m a a3" x="600" y="170" text-anchor="middle" font-size="15" fill="#4df3ff" filter="url(#glow)">reply received ✓  let's build something.</text>
+<path class="f" d="M60 100H330M870 100H1140" stroke="#4df3ff" stroke-opacity=".5"/>
+<circle r="3.5" fill="#4df3ff" filter="url(#glow)"><animateMotion dur="2.4s" repeatCount="indefinite" path="M60 100H330"/></circle>
+<circle r="3.5" fill="#4df3ff" filter="url(#glow)"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M1140 100H870"/></circle></svg>

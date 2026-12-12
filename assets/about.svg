@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 472" width="1200" height="472" role="img" aria-label="About Josua: terminal">
+<defs><filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".04"/></pattern></defs>
+<style>.m{font-family:'JetBrains Mono',Consolas,'Courier New',monospace;font-size:16px}.blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect width="1200" height="472" rx="18" fill="#080808"/><rect width="1200" height="472" rx="18" fill="url(#dots)"/>
+<rect x=".5" y=".5" width="1199" height="471" rx="18" fill="none" stroke="#1f1f1f"/>
+<path d="M0 46H1200" stroke="#1a1a1a"/>
+<circle cx="28" cy="23" r="6" fill="#4df3ff" filter="url(#glow)"/><circle cx="48" cy="23" r="6" fill="#2a2a2a"/><circle cx="68" cy="23" r="6" fill="#2a2a2a"/>
+<text class="m" x="600.0" y="28" text-anchor="middle" font-size="13" fill="#555">joss@itdel: ~/about — zsh</text>
+<text class="m" x="1172" y="28" text-anchor="end" font-size="12" fill="#3d3d3d">utf-8 · 80×24</text>
+<clipPath id="c0"><rect x="40" y="58" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="0.40s" dur="0.22s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c0)"><text class="m" x="44" y="78" fill="#4df3ff" filter="url(#glow)">$</text><text class="m" x="66" y="78" fill="#f2f2f2">whoami</text></g>
+<clipPath id="c1"><rect x="40" y="84" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="0.97s" dur="0.25s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c1)"><text class="m" x="44" y="104" fill="#9a9a9a">josua_hm_manurung  (aka joss)</text></g>
+<clipPath id="c2"><rect x="40" y="110" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="1.34s" dur="0.41s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c2)"><text class="m" x="44" y="130" fill="#4df3ff" filter="url(#glow)">$</text><text class="m" x="66" y="130" fill="#f2f2f2">cat about.txt</text></g>
+<clipPath id="c3"><rect x="40" y="136" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="2.10s" dur="0.25s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c3)"><text class="m" x="44" y="156" fill="#9a9a9a">Student at Institut Teknologi Del, working where infrastructure meets software.</text></g>
+<clipPath id="c4"><rect x="40" y="162" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="2.47s" dur="0.25s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c4)"><text class="m" x="44" y="182" fill="#9a9a9a">I deploy private clouds, design networks that survive failure,</text></g>
+<clipPath id="c5"><rect x="40" y="188" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="2.84s" dur="0.25s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c5)"><text class="m" x="44" y="208" fill="#9a9a9a">build distributed systems and automate the pipelines that ship them.</text></g>
+<clipPath id="c6"><rect x="40" y="214" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="3.21s" dur="0.33s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c6)"><text class="m" x="44" y="234" fill="#4df3ff" filter="url(#glow)">$</text><text class="m" x="66" y="234" fill="#f2f2f2">ls ./focus</text></g>
+<clipPath id="c7"><rect x="40" y="240" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="3.89s" dur="0.25s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c7)"><text class="m" x="44" y="260" fill="#9a9a9a">cloud/    network/    devops/    software/</text></g>
+<clipPath id="c8"><rect x="40" y="266" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="4.26s" dur="0.61s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c8)"><text class="m" x="44" y="286" fill="#4df3ff" filter="url(#glow)">$</text><text class="m" x="66" y="286" fill="#f2f2f2">cat achievements.log</text></g>
+<clipPath id="c9"><rect x="40" y="292" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="5.22s" dur="0.25s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c9)"><text class="m" x="44" y="312" fill="#4df3ff">[+]</text><text class="m" x="88" y="312" fill="#bdbdbd">Author of "Dasar Teori Graf" (ISBN 978-634-7043-58-0)</text></g>
+<clipPath id="c10"><rect x="40" y="318" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="5.59s" dur="0.25s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c10)"><text class="m" x="44" y="338" fill="#4df3ff">[+]</text><text class="m" x="88" y="338" fill="#bdbdbd">Best Writing Award, Garuda Essay Award on AI (2026)</text></g>
+<clipPath id="c11"><rect x="40" y="344" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="5.96s" dur="0.25s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c11)"><text class="m" x="44" y="364" fill="#4df3ff">[+]</text><text class="m" x="88" y="364" fill="#bdbdbd">National participant, GEMASTIK XVIII (2025)</text></g>
+<clipPath id="c12"><rect x="40" y="370" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="6.33s" dur="0.25s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c12)"><text class="m" x="44" y="390" fill="#4df3ff">[+]</text><text class="m" x="88" y="390" fill="#bdbdbd">21 certificates: Huawei HCIA, AWS, The Linux Foundation, Microsoft</text></g>
+<clipPath id="c13"><rect x="40" y="396" width="0" height="28"><animate attributeName="width" from="0" to="1120" begin="6.70s" dur="0.05s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#c13)"><text class="m" x="44" y="416" fill="#4df3ff" filter="url(#glow)">$</text><text class="m" x="66" y="416" fill="#f2f2f2"></text><rect class="blink" x="66" y="401" width="10" height="19" fill="#4df3ff" filter="url(#glow)"/></g>
+</svg>
